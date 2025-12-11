@@ -1,0 +1,5 @@
+Sistema de producción CAP , y uso
+en dos ejemplos :
+Grafo 
+y Matriz ordenada
+con Minería de Datos con Clementine 10 de IBM
